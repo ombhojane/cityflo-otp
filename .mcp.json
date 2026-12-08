@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cityflo-otp": {
+      "command": "uv",
+      "args": ["run", "--directory", ".", "cityflo-otp"]
+    }
+  }
+}

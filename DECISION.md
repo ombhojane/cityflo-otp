@@ -12,10 +12,10 @@
 | 2 | **R-26** | **5.5 min** | 4 of 7 days | ~1 in 26 (3.9%) | LATE |
 | 3 | **R-33** | **5.0 min** | 6 of 7 days | ~1 in 13 (7.7%) | LATE |
 
-Four routes are **LATE** in total: R-14, R-26, R-33, and R-31 is **not** — the fourth
-LATE-adjacent route is **R-37** (typical 4.0, below the line). Every other route runs within
-5 minutes of its timetable on a typical day. One route, **R-35**, had a bad day worth its own
-line (see call 3). Full table: run `route_verdicts`.
+Three routes are **LATE** (typical day ≥ 5 min): R-14, R-26, R-33. The next closest is **R-37**
+(typical 4.0) — still under the line. Every other route runs within 5 minutes of its timetable on a
+typical day. One route, **R-35**, had a bad day worth its own line (see call 3). Full table: run
+`route_verdicts`.
 
 R-14 is not a close call. It is late on every day of the week, by a clear margin, and one trip in
 four lands more than 10 minutes behind. The rest of this doc is about the calls the review *will*
